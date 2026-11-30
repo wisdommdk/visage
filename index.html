@@ -55,7 +55,7 @@ a { color: var(--verde-700); }
 /* Secciones */
 section.bloque { background: #fff; border-radius: 18px; padding: 26px 22px; margin: 22px 0;
   box-shadow: 0 2px 14px rgba(20,38,28,.07); }
-.bloque > h2 { font-size: 1.6rem; color: var(--verde-900); }
+.bloque > h2 { font-size: 1.55rem; color: var(--verde-900); letter-spacing: -.02em; }
 .bloque > h2 .filete { display: block; width: 52px; height: 3px; background: var(--dorado); margin-top: 10px; border-radius: 2px; }
 
 /* Servicios */
@@ -73,14 +73,57 @@ section.bloque { background: #fff; border-radius: 18px; padding: 26px 22px; marg
 .tiempo { font-size: .82rem; color: #4a5a50; font-weight: 500; white-space: nowrap; }
 .precio { font-weight: 800; font-size: 1.15rem; color: var(--verde-900); white-space: nowrap; letter-spacing: -.02em; }
 .precio.cotiza { font-size: .92rem; color: var(--verde-700); font-weight: 600; }
-.mini { font-size: .8rem; padding: 6px 12px; border-radius: 8px; background: var(--verde-100);
-  color: var(--verde-900); text-decoration: none; font-weight: 600; }
+.mini { font-size: .84rem; padding: 10px 14px; min-height: 40px; display: inline-flex; align-items: center;
+  border-radius: 10px; background: var(--verde-100); color: var(--verde-900); text-decoration: none; font-weight: 700; }
 
 /* Promos */
-.promo { border-left: 4px solid var(--dorado); padding: 4px 0 4px 16px; margin-bottom: 18px; }
-.promo strong { display: block; font-size: 1.08rem; }
-.promo p { margin: 4px 0; font-size: .95rem; }
-.promo .nota { font-size: .8rem; text-transform: uppercase; letter-spacing: .1em; color: var(--verde-700); }
+.promos-grid { display: grid; gap: 14px; }
+.promo { position: relative; border-radius: 16px; padding: 20px 18px 18px; background: var(--verde-100);
+  border: 1px solid #e6d3bd; overflow: hidden; }
+.promo h3 { font-size: 1.22rem; color: var(--verde-900); margin: 0 0 6px; }
+.promo p { margin: 0 0 12px; font-size: .95rem; color: #4a3a30; }
+.promo .nota { display: inline-block; font-size: .78rem; text-transform: uppercase; letter-spacing: .12em;
+  color: #7a4a30; font-weight: 700; background: rgba(255,255,255,.75); padding: 5px 10px; border-radius: 999px; }
+.promo-destacada { background: linear-gradient(150deg, #5a3620, #7a4a30); color: #fff; border: 0;
+  box-shadow: 0 12px 30px rgba(90,54,32,.28); }
+.promo-destacada h3 { color: #fff; font-size: 1.5rem; }
+.promo-destacada p { color: #f1e2cf; }
+.promo-destacada .nota { background: rgba(255,255,255,.18); color: #fff; }
+.promo .cinta { position: absolute; top: 16px; right: -40px; width: 168px; transform: rotate(38deg);
+  background: var(--dorado); color: #2b1a0e; font-size: .64rem; font-weight: 800; letter-spacing: .09em;
+  text-transform: uppercase; text-align: center; padding: 6px 0; box-shadow: 0 2px 8px rgba(0,0,0,.22); }
+.promo-cta { display: inline-flex; align-items: center; justify-content: center; min-height: 48px;
+  margin-top: 14px; padding: 10px 18px; border-radius: 12px; background: #fff; color: var(--verde-900);
+  border: 2px solid var(--verde-500); font-weight: 700; font-size: .95rem; text-decoration: none; width: 100%;
+  transition: transform .18s ease, box-shadow .18s ease; }
+.promo-destacada .promo-cta { background: var(--verde-100); border-color: var(--verde-100); }
+.promo-cta:active { transform: scale(.98); }
+
+/* Animaciones */
+@keyframes subir { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes pulso { 0%,100% { box-shadow: 0 0 0 0 rgba(124,240,164,.55); } 70% { box-shadow: 0 0 0 10px rgba(124,240,164,0); } }
+@keyframes brillo { from { background-position: -160% 0; } to { background-position: 260% 0; } }
+.hero > * { animation: subir .62s cubic-bezier(.22,.8,.28,1) both; }
+.hero > *:nth-child(1) { animation-delay: .02s; }
+.hero > *:nth-child(2) { animation-delay: .08s; }
+.hero > *:nth-child(3) { animation-delay: .14s; }
+.hero > *:nth-child(4) { animation-delay: .20s; }
+.hero > *:nth-child(5) { animation-delay: .26s; }
+.hero .estado .dot { animation: pulso 2.4s ease-out infinite; }
+.revelar { opacity: 0; transform: translateY(22px); transition: opacity .6s ease, transform .6s cubic-bezier(.22,.8,.28,1); }
+.revelar.visible { opacity: 1; transform: none; }
+.serv { transition: background-color .2s ease, padding-left .2s ease; }
+.serv:active, .serv.abierto { background: #fbf7f1; }
+.mini, .chip, .btn { transition: transform .16s ease, box-shadow .16s ease, background-color .16s ease; }
+.mini:active, .chip:active, .btn:active { transform: scale(.97); }
+.btn-primario { position: relative; overflow: hidden; }
+.btn-primario::after { content: ""; position: absolute; inset: 0; background: linear-gradient(105deg, transparent 35%,
+  rgba(255,255,255,.28) 48%, transparent 62%); background-size: 220% 100%; background-position: -160% 0;
+  animation: brillo 4.6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .revelar { opacity: 1; transform: none; }
+}
 
 /* Horario */
 table.horario { width: 100%; border-collapse: collapse; font-size: .95rem; }
@@ -128,18 +171,18 @@ table.horario tr.hoy td:first-child::after { content: " · hoy"; font-size: .78r
     <a class="btn btn-wa" href="https://www.google.com/maps/search/?api=1&amp;query=Diagonal+de+San+Antonio+945+Narvarte+Poniente+CDMX" target="_blank" rel="noopener">Cómo llegar</a>
   </div>
 
-  <section class="bloque">
+  <section class="bloque revelar">
     <h2>Servicios y precios<span class="filete"></span></h2>
     <p style="margin:0;color:#4a5a50;font-size:.95rem">Toca <strong>Agendar</strong> en el servicio que te interesa y te llegamos con todo listo.</p>
-    <section class="grupo"><h3>Mirada</h3><ul><li class="serv"><div class="serv-txt"><h4>Lash lifting</h4><p>Rizado, tratamiento de queratina y efecto rímel. Hasta 8 semanas.</p></div><div class="serv-meta"><span class="tiempo">90 min</span><span class="precio cotiza">Cotiza</span><a class="mini" href="https://wa.me/5215511369050?text=Hola Moni, quiero agendar: Lash lifting" target="_blank" rel="noopener">Agendar</a></div></li><li class="serv"><div class="serv-txt"><h4>Laminado de cejas</h4><p>Diseño, depilación, planchado y henna.</p></div><div class="serv-meta"><span class="tiempo">60 min</span><span class="precio cotiza">Cotiza</span><a class="mini" href="https://wa.me/5215511369050?text=Hola Moni, quiero agendar: Laminado de cejas" target="_blank" rel="noopener">Agendar</a></div></li><li class="serv"><div class="serv-txt"><h4>Dúo lash lifting + cejas</h4><p>Lash lifting (rizado, queratina, efecto rímel) + laminado de cejas (diseño, depilación, planchado, henna).</p></div><div class="serv-meta"><span class="tiempo">2 h 30 min</span><span class="precio">$570</span><a class="mini" href="https://wa.me/5215511369050?text=Hola Moni, quiero agendar: Dúo lash lifting + cejas" target="_blank" rel="noopener">Agendar</a></div></li><li class="serv"><div class="serv-txt"><h4>Diseño, depilación y planchado de cejas</h4><p>Diseño según tu rostro.</p></div><div class="serv-meta"><span class="tiempo">45 min</span><span class="precio cotiza">Cotiza</span><a class="mini" href="https://wa.me/5215511369050?text=Hola Moni, quiero agendar: Diseño, depilación y planchado de cejas" target="_blank" rel="noopener">Agendar</a></div></li></ul></section><section class="grupo"><h3>Facial</h3><ul><li class="serv"><div class="serv-txt"><h4>Limpieza facial profunda</h4><p>Extracción, exfoliación y mascarilla según tu piel.</p></div><div class="serv-meta"><span class="tiempo">75 min</span><span class="precio cotiza">Cotiza</span><a class="mini" href="https://wa.me/5215511369050?text=Hola Moni, quiero agendar: Limpieza facial profunda" target="_blank" rel="noopener">Agendar</a></div></li><li class="serv"><div class="serv-txt"><h4>Facial etnobotánico completo</h4><p>Limpieza, exfoliación, mascarilla natural, masaje facial y fototerapia LED.</p></div><div class="serv-meta"><span class="tiempo">90 min</span><span class="precio">$870</span><a class="mini" href="https://wa.me/5215511369050?text=Hola Moni, quiero agendar: Facial etnobotánico completo" target="_blank" rel="noopener">Agendar</a></div></li><li class="serv"><div class="serv-txt"><h4>Facial antiedad con gadgets</h4><p>Radiofrecuencia y estimulación para firmeza.</p></div><div class="serv-meta"><span class="tiempo">90 min</span><span class="precio cotiza">Cotiza</span><a class="mini" href="https://wa.me/5215511369050?text=Hola Moni, quiero agendar: Facial antiedad con gadgets" target="_blank" rel="noopener">Agendar</a></div></li><li class="serv"><div class="serv-txt"><h4>Micropigmentación de labios</h4><p>Color y definición con acabado natural.</p></div><div class="serv-meta"><span class="tiempo">3 h</span><span class="precio cotiza">Cotiza</span><a class="mini" href="https://wa.me/5215511369050?text=Hola Moni, quiero agendar: Micropigmentación de labios" target="_blank" rel="noopener">Agendar</a></div></li></ul></section><section class="grupo"><h3>Cuerpo</h3><ul><li class="serv"><div class="serv-txt"><h4>Masaje relajante</h4><p>Descontracturante, aceites naturales.</p></div><div class="serv-meta"><span class="tiempo">60 min</span><span class="precio">$470</span><a class="mini" href="https://wa.me/5215511369050?text=Hola Moni, quiero agendar: Masaje relajante" target="_blank" rel="noopener">Agendar</a></div></li><li class="serv"><div class="serv-txt"><h4>Masaje + facial (combo)</h4><p>Dos tratamientos en una sola visita.</p></div><div class="serv-meta"><span class="tiempo">90 min</span><span class="precio">$470</span><a class="mini" href="https://wa.me/5215511369050?text=Hola Moni, quiero agendar: Masaje + facial (combo)" target="_blank" rel="noopener">Agendar</a></div></li><li class="serv"><div class="serv-txt"><h4>Tratamiento corporal etnobotánico</h4><p>Exfoliación y envoltura con activos botánicos.</p></div><div class="serv-meta"><span class="tiempo">75 min</span><span class="precio cotiza">Cotiza</span><a class="mini" href="https://wa.me/5215511369050?text=Hola Moni, quiero agendar: Tratamiento corporal etnobotánico" target="_blank" rel="noopener">Agendar</a></div></li><li class="serv"><div class="serv-txt"><h4>Masaje craneofacial</h4><p>Alivio de tensión en cuello, mandíbula y cuero cabelludo.</p></div><div class="serv-meta"><span class="tiempo">45 min</span><span class="precio cotiza">Cotiza</span><a class="mini" href="https://wa.me/5215511369050?text=Hola Moni, quiero agendar: Masaje craneofacial" target="_blank" rel="noopener">Agendar</a></div></li></ul></section>
+    <section class="grupo revelar"><h3>Mirada</h3><ul><li class="serv"><div class="serv-txt"><h4>Lash lifting</h4><p>Rizado, tratamiento de queratina y efecto rímel. Hasta 8 semanas.</p></div><div class="serv-meta"><span class="tiempo">90 min</span><span class="precio cotiza">Cotiza</span><a class="mini" href="https://wa.me/5215511369050?text=Hola Moni, quiero agendar: Lash lifting" target="_blank" rel="noopener">Agendar</a></div></li><li class="serv"><div class="serv-txt"><h4>Laminado de cejas</h4><p>Diseño, depilación, planchado y henna.</p></div><div class="serv-meta"><span class="tiempo">60 min</span><span class="precio cotiza">Cotiza</span><a class="mini" href="https://wa.me/5215511369050?text=Hola Moni, quiero agendar: Laminado de cejas" target="_blank" rel="noopener">Agendar</a></div></li><li class="serv"><div class="serv-txt"><h4>Dúo lash lifting + cejas</h4><p>Lash lifting (rizado, queratina, efecto rímel) + laminado de cejas (diseño, depilación, planchado, henna).</p></div><div class="serv-meta"><span class="tiempo">2 h 30 min</span><span class="precio">$570</span><a class="mini" href="https://wa.me/5215511369050?text=Hola Moni, quiero agendar: Dúo lash lifting + cejas" target="_blank" rel="noopener">Agendar</a></div></li><li class="serv"><div class="serv-txt"><h4>Diseño, depilación y planchado de cejas</h4><p>Diseño según tu rostro.</p></div><div class="serv-meta"><span class="tiempo">45 min</span><span class="precio cotiza">Cotiza</span><a class="mini" href="https://wa.me/5215511369050?text=Hola Moni, quiero agendar: Diseño, depilación y planchado de cejas" target="_blank" rel="noopener">Agendar</a></div></li></ul></section><section class="grupo revelar"><h3>Facial</h3><ul><li class="serv"><div class="serv-txt"><h4>Limpieza facial profunda</h4><p>Extracción, exfoliación y mascarilla según tu piel.</p></div><div class="serv-meta"><span class="tiempo">75 min</span><span class="precio cotiza">Cotiza</span><a class="mini" href="https://wa.me/5215511369050?text=Hola Moni, quiero agendar: Limpieza facial profunda" target="_blank" rel="noopener">Agendar</a></div></li><li class="serv"><div class="serv-txt"><h4>Facial etnobotánico completo</h4><p>Limpieza, exfoliación, mascarilla natural, masaje facial y fototerapia LED.</p></div><div class="serv-meta"><span class="tiempo">90 min</span><span class="precio">$870</span><a class="mini" href="https://wa.me/5215511369050?text=Hola Moni, quiero agendar: Facial etnobotánico completo" target="_blank" rel="noopener">Agendar</a></div></li><li class="serv"><div class="serv-txt"><h4>Facial antiedad con gadgets</h4><p>Radiofrecuencia y estimulación para firmeza.</p></div><div class="serv-meta"><span class="tiempo">90 min</span><span class="precio cotiza">Cotiza</span><a class="mini" href="https://wa.me/5215511369050?text=Hola Moni, quiero agendar: Facial antiedad con gadgets" target="_blank" rel="noopener">Agendar</a></div></li><li class="serv"><div class="serv-txt"><h4>Micropigmentación de labios</h4><p>Color y definición con acabado natural.</p></div><div class="serv-meta"><span class="tiempo">3 h</span><span class="precio cotiza">Cotiza</span><a class="mini" href="https://wa.me/5215511369050?text=Hola Moni, quiero agendar: Micropigmentación de labios" target="_blank" rel="noopener">Agendar</a></div></li></ul></section><section class="grupo revelar"><h3>Cuerpo</h3><ul><li class="serv"><div class="serv-txt"><h4>Masaje relajante</h4><p>Descontracturante, aceites naturales.</p></div><div class="serv-meta"><span class="tiempo">60 min</span><span class="precio">$470</span><a class="mini" href="https://wa.me/5215511369050?text=Hola Moni, quiero agendar: Masaje relajante" target="_blank" rel="noopener">Agendar</a></div></li><li class="serv"><div class="serv-txt"><h4>Masaje + facial (combo)</h4><p>Dos tratamientos en una sola visita.</p></div><div class="serv-meta"><span class="tiempo">90 min</span><span class="precio">$470</span><a class="mini" href="https://wa.me/5215511369050?text=Hola Moni, quiero agendar: Masaje + facial (combo)" target="_blank" rel="noopener">Agendar</a></div></li><li class="serv"><div class="serv-txt"><h4>Tratamiento corporal etnobotánico</h4><p>Exfoliación y envoltura con activos botánicos.</p></div><div class="serv-meta"><span class="tiempo">75 min</span><span class="precio cotiza">Cotiza</span><a class="mini" href="https://wa.me/5215511369050?text=Hola Moni, quiero agendar: Tratamiento corporal etnobotánico" target="_blank" rel="noopener">Agendar</a></div></li><li class="serv"><div class="serv-txt"><h4>Masaje craneofacial</h4><p>Alivio de tensión en cuello, mandíbula y cuero cabelludo.</p></div><div class="serv-meta"><span class="tiempo">45 min</span><span class="precio cotiza">Cotiza</span><a class="mini" href="https://wa.me/5215511369050?text=Hola Moni, quiero agendar: Masaje craneofacial" target="_blank" rel="noopener">Agendar</a></div></li></ul></section>
   </section>
 
-  <section class="bloque">
+  <section class="bloque revelar">
     <h2>Promociones<span class="filete"></span></h2>
-    <div class="promo"><strong>Duo Perfecto · $570</strong><p>Lash lifting + laminado de cejas. Pestañas más largas hasta por 8 semanas.</p><span class="nota">Promoción por tiempo limitado</span></div><div class="promo"><strong>15% en tratamientos faciales</strong><p>Descuento en todos los tratamientos faciales.</p><span class="nota">Vigente</span></div><div class="promo"><strong>Buen Fin · 9 meses sin intereses</strong><p>Toda la tienda con descuento y gadgets de rejuvenecimiento facial a meses.</p><span class="nota">Toda la tienda</span></div>
+    <div class="promos-grid"><article class="promo promo-destacada revelar"><span class="cinta">Promo del mes</span><h3>Duo Perfecto · $570</h3><p>Lash lifting + laminado de cejas. Pestañas más largas hasta por 8 semanas.</p><span class="nota">Promoción por tiempo limitado</span><a class="promo-cta" href="https://wa.me/5215511369050?text=Hola%20Moni,%20quiero%20la%20promo:%20Duo%20Perfecto%20·%20$570" target="_blank" rel="noopener">Quiero esta promo</a></article><article class="promo revelar"><h3>15% en tratamientos faciales</h3><p>Descuento en todos los tratamientos faciales.</p><span class="nota">Vigente</span><a class="promo-cta" href="https://wa.me/5215511369050?text=Hola%20Moni,%20quiero%20la%20promo:%2015%%20en%20tratamientos%20faciales" target="_blank" rel="noopener">Quiero esta promo</a></article><article class="promo revelar"><h3>Buen Fin · 9 meses sin intereses</h3><p>Toda la tienda con descuento y gadgets de rejuvenecimiento facial a meses.</p><span class="nota">Toda la tienda</span><a class="promo-cta" href="https://wa.me/5215511369050?text=Hola%20Moni,%20quiero%20la%20promo:%20Buen%20Fin%20·%209%20meses%20sin%20intereses" target="_blank" rel="noopener">Quiero esta promo</a></article></div>
   </section>
 
-  <section class="bloque">
+  <section class="bloque revelar">
     <h2>Horario<span class="filete"></span></h2>
     <table class="horario"><tr class="hoy"><td>Lunes</td><td>8:00 am – 5:00 pm</td></tr><tr><td>Martes</td><td>8:00 am – 5:00 pm</td></tr><tr><td>Miércoles</td><td>8:00 am – 5:00 pm</td></tr><tr><td>Jueves</td><td>8:00 am – 5:00 pm</td></tr><tr><td>Viernes</td><td>8:00 am – 5:00 pm</td></tr><tr><td>Sábado</td><td>10:00 am – 8:00 pm</td></tr><tr><td>Domingo</td><td>10:00 am – 8:00 pm</td></tr></table>
     <p style="margin:14px 0 0;font-size:.88rem;color:#4a5a50">Sábados y domingos abrimos — cuando casi todo está cerrado.</p>
@@ -147,7 +190,7 @@ table.horario tr.hoy td:first-child::after { content: " · hoy"; font-size: .78r
 
   
 
-  <section class="bloque">
+  <section class="bloque revelar">
     <h2>Dónde y cómo contactarme<span class="filete"></span></h2>
     <div class="dato"><span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#2d6a4f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span><span>Diagonal de San Antonio 945, 2do piso, interior 3<br>Narvarte Poniente, Benito Juárez, CP 03020<br><small style="color:#6b7a71">Metro Etiopía, a 10 minutos caminando</small></span></div>
     <div class="dato"><span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#2d6a4f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span><span><a href="tel:+525511369050">+52 55 1136 9050</a></span></div>
@@ -160,6 +203,48 @@ table.horario tr.hoy td:first-child::after { content: " · hoy"; font-size: .78r
 </div>
 
 <script>
+// Revelado al hacer scroll (se desactiva con prefers-reduced-motion)
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els = document.querySelectorAll('.revelar');
+  if (reduce || !('IntersectionObserver' in window)) {
+    els.forEach(function(el) { el.classList.add('visible'); });
+  } else {
+    var obs = new IntersectionObserver(function(entradas){
+      entradas.forEach(function(en){
+        if (en.isIntersecting) { en.target.classList.add('visible'); obs.unobserve(en.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    els.forEach(function(el) { obs.observe(el); });
+  }
+})();
+
+// Contador animado del precio cuando entra en pantalla
+(function(){
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var precios = document.querySelectorAll('.precio:not(.cotiza)');
+  if (!('IntersectionObserver' in window)) return;
+  var obs = new IntersectionObserver(function(entradas){
+    entradas.forEach(function(en){
+      if (!en.isIntersecting) return;
+      var el = en.target, texto = el.textContent.trim();
+      var num = parseInt(texto.replace(/[^0-9]/g, ''), 10);
+      if (!num) return;
+      var t0 = null, dur = 750;
+      function paso(ts){
+        if (!t0) t0 = ts;
+        var p = Math.min((ts - t0) / dur, 1);
+        var actual = Math.round(num * (1 - Math.pow(1 - p, 3)));
+        el.textContent = '$' + actual.toLocaleString('es-MX');
+        if (p < 1) requestAnimationFrame(paso);
+      }
+      requestAnimationFrame(paso);
+      obs.unobserve(el);
+    });
+  }, { threshold: 0.6 });
+  precios.forEach(function(p) { obs.observe(p); });
+})();
+
 // Estado abierto/cerrado calculado en el navegador con el horario del negocio.
 (function(){
   var horario = [["Lunes", "8:00 am – 5:00 pm"], ["Martes", "8:00 am – 5:00 pm"], ["Miércoles", "8:00 am – 5:00 pm"], ["Jueves", "8:00 am – 5:00 pm"], ["Viernes", "8:00 am – 5:00 pm"], ["Sábado", "10:00 am – 8:00 pm"], ["Domingo", "10:00 am – 8:00 pm"]];
