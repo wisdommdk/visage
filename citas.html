@@ -68,6 +68,7 @@ body{margin:0;background:var(--crema);color:var(--tinta);font-family:'Raleway',s
 <input id="tel" placeholder="WhatsApp (10 dígitos)" inputmode="tel" autocomplete="tel" style="margin-top:10px">
 <input id="nota" placeholder="Algo que Moni deba saber (opcional)" style="margin-top:10px">
 <p class="nota">Al reservar se aparta tu lugar. Moni te confirma por WhatsApp.</p>
+<p class="nota" id="fuente" style="font-size:.78rem"></p>
 <button class="btn" id="enviar" type="submit" disabled>Confirmar cita</button>
 <div class="aviso oculto" id="error"></div></section>
 </form>
@@ -119,6 +120,8 @@ function cargarDias(){
      if(!d.dias || !d.dias.length){document.getElementById('sinfechas').classList.remove('oculto');
        elNota.textContent='Sin horarios disponibles.'; return}
      document.getElementById('sinfechas').classList.add('oculto');
+     var ft=document.getElementById('fuente');
+     if(ft) ft.textContent=(d.fuente==='google'?'Disponibilidad sincronizada con el calendario de Moni.':'Disponibilidad actualizada hace unos minutos.');
      d.dias.forEach(function(x){var dt=new Date(x.fecha+'T12:00:00');
        var b=document.createElement('button'); b.type='button'; b.className='dia'; b.dataset.fecha=x.fecha;
        b.innerHTML='<span class="d">'+dt.toLocaleDateString('es-MX',{weekday:'short'})+'</span><span class="n">'+dt.getDate()+'</span>';
