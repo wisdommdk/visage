@@ -178,6 +178,8 @@ document.getElementById('f').addEventListener('submit',function(ev){
      document.getElementById('wa').href='https://wa.me/'+WA+'?text='+
        encodeURIComponent('Hola Moni, aparté cita: '+cuerpo.servicio+' el '+cuerpo.fecha+' a las '+cuerpo.hora+'.');
      document.getElementById('f').classList.add('oculto');
+     document.getElementById('modo-wa').classList.add('oculto');
+     document.getElementById('resumen-barra').classList.remove('on');
      document.getElementById('exito').classList.remove('oculto');
      window.scrollTo(0,0);
    }).catch(function(){elError.textContent='Sin conexión con la agenda. Escríbele por WhatsApp.';
