@@ -63,19 +63,22 @@
           "n": "Lash lifting",
           "d": "Rizado, tratamiento de queratina y efecto rímel. Hasta 8 semanas.",
           "p": null,
-          "t": "90 min"
+          "t": "90 min",
+          "img": "img/lash_lifting.jpg"
         },
         {
           "n": "Dúo lash lifting + cejas",
           "d": "Lash lifting (rizado, queratina, efecto rímel) + laminado de cejas (diseño, depilación, planchado, henna).",
           "p": 570,
-          "t": "2 h 30 min"
+          "t": "2 h 30 min",
+          "img": "img/duo_cejas.jpg"
         },
         {
           "n": "Diseño, depilación y planchado de cejas",
           "d": "Diseño según tu rostro.",
           "p": null,
-          "t": "45 min"
+          "t": "45 min",
+          "img": "img/cejas_diseno.jpg"
         }
       ]
     },
@@ -86,25 +89,29 @@
           "n": "Limpieza facial profunda",
           "d": "Extracción, exfoliación y mascarilla según tu piel.",
           "p": null,
-          "t": "75 min"
+          "t": "75 min",
+          "img": "img/limpieza_facial.jpg"
         },
         {
           "n": "Facial etnobotánico completo",
           "d": "Limpieza, exfoliación, mascarilla natural, masaje facial y fototerapia LED.",
           "p": 870,
-          "t": "90 min"
+          "t": "90 min",
+          "img": "img/facial_etnobotanico.jpg"
         },
         {
           "n": "Facial antiedad con gadgets",
           "d": "Radiofrecuencia y estimulación para firmeza.",
           "p": null,
-          "t": "90 min"
+          "t": "90 min",
+          "img": "img/facial_antiedad.jpg"
         },
         {
           "n": "Micropigmentación de labios",
           "d": "Color y definición con acabado natural.",
           "p": null,
-          "t": "3 h"
+          "t": "3 h",
+          "img": "img/micropigmentacion.jpg"
         }
       ]
     },
@@ -115,25 +122,29 @@
           "n": "Masaje relajante",
           "d": "Descontracturante, aceites naturales.",
           "p": 470,
-          "t": "60 min"
+          "t": "60 min",
+          "img": "img/masaje_relajante.jpg"
         },
         {
           "n": "Masaje + facial (combo)",
           "d": "Dos tratamientos en una sola visita.",
           "p": 470,
-          "t": "90 min"
+          "t": "90 min",
+          "img": "img/masaje_facial_combo.jpg"
         },
         {
           "n": "Tratamiento corporal etnobotánico",
           "d": "Exfoliación y envoltura con activos botánicos.",
           "p": null,
-          "t": "75 min"
+          "t": "75 min",
+          "img": "img/corporal_etnobotanico.jpg"
         },
         {
           "n": "Masaje craneofacial",
           "d": "Alivio de tensión en cuello, mandíbula y cuero cabelludo.",
           "p": null,
-          "t": "45 min"
+          "t": "45 min",
+          "img": "img/craneofacial.jpg"
         }
       ]
     }
