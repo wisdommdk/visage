@@ -64,21 +64,24 @@
           "d": "Rizado, tratamiento de queratina y efecto rímel. Hasta 8 semanas.",
           "p": null,
           "t": "90 min",
-          "img": "img/lash_lifting.jpg"
+          "img": "img/lash_lifting.jpg",
+          "min": 90
         },
         {
           "n": "Dúo lash lifting + cejas",
           "d": "Lash lifting (rizado, queratina, efecto rímel) + laminado de cejas (diseño, depilación, planchado, henna).",
           "p": 570,
           "t": "2 h 30 min",
-          "img": "img/duo_cejas.jpg"
+          "img": "img/duo_cejas.jpg",
+          "min": 150
         },
         {
           "n": "Diseño, depilación y planchado de cejas",
           "d": "Diseño según tu rostro.",
           "p": null,
           "t": "45 min",
-          "img": "img/cejas_diseno.jpg"
+          "img": "img/cejas_diseno.jpg",
+          "min": 45
         }
       ]
     },
@@ -90,28 +93,32 @@
           "d": "Extracción, exfoliación y mascarilla según tu piel.",
           "p": null,
           "t": "75 min",
-          "img": "img/limpieza_facial.jpg"
+          "img": "img/limpieza_facial.jpg",
+          "min": 75
         },
         {
           "n": "Facial etnobotánico completo",
           "d": "Limpieza, exfoliación, mascarilla natural, masaje facial y fototerapia LED.",
           "p": 870,
           "t": "90 min",
-          "img": "img/facial_etnobotanico.jpg"
+          "img": "img/facial_etnobotanico.jpg",
+          "min": 90
         },
         {
           "n": "Facial antiedad con gadgets",
           "d": "Radiofrecuencia y estimulación para firmeza.",
           "p": null,
           "t": "90 min",
-          "img": "img/facial_antiedad.jpg"
+          "img": "img/facial_antiedad.jpg",
+          "min": 90
         },
         {
           "n": "Micropigmentación de labios",
           "d": "Color y definición con acabado natural.",
           "p": null,
           "t": "3 h",
-          "img": "img/micropigmentacion.jpg"
+          "img": "img/micropigmentacion.jpg",
+          "min": 180
         }
       ]
     },
@@ -123,28 +130,32 @@
           "d": "Descontracturante, aceites naturales.",
           "p": 470,
           "t": "60 min",
-          "img": "img/masaje_relajante.jpg"
+          "img": "img/masaje_relajante.jpg",
+          "min": 60
         },
         {
           "n": "Masaje + facial (combo)",
           "d": "Dos tratamientos en una sola visita.",
           "p": 470,
           "t": "90 min",
-          "img": "img/masaje_facial_combo.jpg"
+          "img": "img/masaje_facial_combo.jpg",
+          "min": 90
         },
         {
           "n": "Tratamiento corporal etnobotánico",
           "d": "Exfoliación y envoltura con activos botánicos.",
           "p": null,
           "t": "75 min",
-          "img": "img/corporal_etnobotanico.jpg"
+          "img": "img/corporal_etnobotanico.jpg",
+          "min": 75
         },
         {
           "n": "Masaje craneofacial",
           "d": "Alivio de tensión en cuello, mandíbula y cuero cabelludo.",
           "p": null,
           "t": "45 min",
-          "img": "img/craneofacial.jpg"
+          "img": "img/craneofacial.jpg",
+          "min": 45
         }
       ]
     }
@@ -153,17 +164,20 @@
     {
       "titulo": "Dúo perfecto · $570",
       "texto": "Lash lifting (rizado, queratina, efecto rímel) + laminado de cejas (diseño, depilación, planchado, henna). Pestañas más largas hasta 8 semanas.",
-      "nota": "Promoción por tiempo limitado"
+      "nota": "Promoción por tiempo limitado",
+      "vence": "2026-12-31"
     },
     {
       "titulo": "15% en tratamientos faciales",
       "texto": "Descuento en todos los tratamientos faciales.",
-      "nota": "Vigente"
+      "nota": "Vigente",
+      "vence": "2026-12-31"
     },
     {
       "titulo": "Buen Fin · 9 meses sin intereses",
       "texto": "Toda la tienda con descuento y gadgets de rejuvenecimiento facial a meses.",
-      "nota": "Toda la tienda"
+      "nota": "Toda la tienda",
+      "vence": "2026-12-05"
     }
   ],
   "galeria": [],
@@ -179,5 +193,8 @@
       "url": "https://www.facebook.com/visagenaturel"
     }
   ],
-  "tipografia": "sans"
+  "tipografia": "sans",
+  "correo": "wisdommdk@gmail.com",
+  "nombre_negocio_correo": "Visage Naturel",
+  "url_publica": "https://wisdommdk.github.io/visage/"
 }
