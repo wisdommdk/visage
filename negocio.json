@@ -16,13 +16,13 @@
   "maps": "https://www.google.com/maps/search/?api=1&query=Diagonal+de+San+Antonio+945+Narvarte+Poniente+CDMX",
   "principal": "Faciales, corporales, pestañas y cejas",
   "paleta": {
-    "verde_900": "#1b4332",
-    "verde_700": "#2d6a4f",
-    "verde_500": "#52b788",
-    "verde_100": "#d8f3dc",
-    "crema": "#fdfaf4",
-    "dorado": "#c9a227",
-    "tinta": "#14261c"
+    "verde_900": "#5a3620",
+    "verde_700": "#7a4a30",
+    "verde_500": "#b28977",
+    "verde_100": "#f1e2cf",
+    "crema": "#f0f0f2",
+    "dorado": "#b08a52",
+    "tinta": "#3b2417"
   },
   "horario": [
     [
@@ -60,19 +60,19 @@
       "items": [
         {
           "n": "Lash lifting",
-          "d": "Pestañas levantadas desde la raíz, hasta 8 semanas.",
-          "p": 699,
+          "d": "Rizado, tratamiento de queratina y efecto rímel. Hasta 8 semanas.",
+          "p": null,
           "t": "90 min"
         },
         {
           "n": "Laminado de cejas",
-          "d": "Cejas alineadas y peinadas hacia arriba.",
-          "p": 600,
+          "d": "Diseño, depilación, planchado y henna.",
+          "p": null,
           "t": "60 min"
         },
         {
           "n": "Dúo lash lifting + cejas",
-          "d": "El paquete completo de mirada.",
+          "d": "Lash lifting (rizado, queratina, efecto rímel) + laminado de cejas (diseño, depilación, planchado, henna).",
           "p": 570,
           "t": "2 h 30 min"
         },
@@ -145,14 +145,19 @@
   ],
   "promos": [
     {
-      "titulo": "Experiencia Dúo",
-      "texto": "Lash lifting + mascarilla etnobotánica + espumoso + Polaroid, para dos. $699 por persona.",
-      "nota": "Reserva con $100"
+      "titulo": "Duo Perfecto · $570",
+      "texto": "Lash lifting + laminado de cejas. Pestañas más largas hasta por 8 semanas.",
+      "nota": "Promoción por tiempo limitado"
     },
     {
-      "titulo": "Lunes de promo relámpago",
-      "texto": "Facial etnobotánico completo de $870 a $550. Solo 5 lugares.",
-      "nota": "Solo lunes"
+      "titulo": "15% en tratamientos faciales",
+      "texto": "Descuento en todos los tratamientos faciales.",
+      "nota": "Vigente"
+    },
+    {
+      "titulo": "Buen Fin · 9 meses sin intereses",
+      "texto": "Toda la tienda con descuento y gadgets de rejuvenecimiento facial a meses.",
+      "nota": "Toda la tienda"
     }
   ],
   "galeria": [],
@@ -167,5 +172,6 @@
       "handle": "Visage Naturel",
       "url": "https://www.facebook.com/visagenaturel"
     }
-  ]
+  ],
+  "tipografia": "sans"
 }
