@@ -1,0 +1,29 @@
+# Visage Naturel — tarjeta digital + agenda
+# Todo en un contenedor: sitio, API de citas, panel y base SQLite en disco del servidor.
+services:
+  visage:
+    image: visage-app:1.2
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: visage-app
+    restart: unless-stopped
+    environment:
+      PUERTO: "8790"
+      RESERVAS_BD: /datos/reservas.db
+      # clave del panel /admin — cambiar en Dokploy, no aquí
+      RESERVAS_CLAVE: ${RESERVAS_CLAVE:-moni2026}
+      # aviso de cada reserva por correo (vacío = no manda correo)
+      GMAIL_USER: ${GMAIL_USER:-}
+      GMAIL_APP_PASSWORD: ${GMAIL_APP_PASSWORD:-}
+    # el usuario de la imagen coincide con el dueño de la carpeta en el servidor
+    user: "1002:1003"
+    volumes:
+      # datos persistentes: reservas.db y las credenciales de Google
+      - /home/hermes/visage/datos:/datos
+    networks:
+      - dokploy-network
+
+networks:
+  dokploy-network:
+    external: true
