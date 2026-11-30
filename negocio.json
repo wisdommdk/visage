@@ -16,14 +16,14 @@
   "maps": "https://www.google.com/maps/search/?api=1&query=Diagonal+de+San+Antonio+945+Narvarte+Poniente+CDMX",
   "principal": "Faciales, corporales, pestañas y cejas",
   "paleta": {
-    "verde_900": "#12332a",
-    "verde_700": "#1d5c48",
-    "verde_500": "#2f8f6e",
-    "verde_300": "#7fc8a9",
-    "verde_100": "#dff2e7",
-    "crema": "#fffdf8",
-    "dorado": "#c9a227",
-    "tinta": "#16241f"
+    "verde_900": "#193622",
+    "verde_700": "#47654e",
+    "verde_500": "#3c656a",
+    "verde_300": "#c6e8ca",
+    "verde_100": "#eaf5ec",
+    "crema": "#fdf9f3",
+    "dorado": "#efbc9b",
+    "tinta": "#42240d"
   },
   "horario": [
     [
@@ -64,12 +64,6 @@
           "d": "Rizado, tratamiento de queratina y efecto rímel. Hasta 8 semanas.",
           "p": null,
           "t": "90 min"
-        },
-        {
-          "n": "Dúo lash lifting + cejas",
-          "d": "Diseño, depilación, planchado y henna.",
-          "p": null,
-          "t": "60 min"
         },
         {
           "n": "Dúo lash lifting + cejas",
