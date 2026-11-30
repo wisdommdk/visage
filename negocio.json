@@ -1,0 +1,80 @@
+{
+  "slug": "visagenaturel",
+  "marca": "Visage Naturel",
+  "tagline": "TU SPA EN CASA",
+  "descripcion": "Estética facial, corporal y de mirada en Narvarte Poniente. Etnobotánica aplicada al cuidado de la piel.",
+  "responsable": "Moni",
+  "telefono": "+52 55 1136 9050",
+  "whatsapp": "5215511369050",
+  "whatsapp_msg": "Hola Moni, vi tu tarjeta y quiero agendar una cita 💚",
+  "direccion": "Diagonal de San Antonio 945, 2do piso, interior 3",
+  "colonia": "Narvarte Poniente",
+  "cp": "03020",
+  "alcaldia": "Benito Juárez",
+  "ciudad": "Ciudad de México",
+  "referencia": "Metro Etiopía, a 10 minutos caminando",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Diagonal+de+San+Antonio+945+Narvarte+Poniente+CDMX",
+  "principal": "Faciales, corporales, pestañas y cejas",
+  "paleta": {
+    "verde_900": "#1b4332",
+    "verde_700": "#2d6a4f",
+    "verde_500": "#52b788",
+    "verde_100": "#d8f3dc",
+    "crema": "#fdfaf4",
+    "dorado": "#c9a227",
+    "tinta": "#14261c"
+  },
+  "horario": [
+    ["Lunes", "8:00 am – 5:00 pm"],
+    ["Martes", "8:00 am – 5:00 pm"],
+    ["Miércoles", "8:00 am – 5:00 pm"],
+    ["Jueves", "8:00 am – 5:00 pm"],
+    ["Viernes", "8:00 am – 5:00 pm"],
+    ["Sábado", "10:00 am – 8:00 pm"],
+    ["Domingo", "10:00 am – 8:00 pm"]
+  ],
+  "servicios": [
+    {
+      "grupo": "Mirada",
+      "items": [
+        {"n": "Lash lifting", "d": "Pestañas levantadas desde la raíz, hasta 8 semanas.", "p": 699, "t": "90 min"},
+        {"n": "Laminado de cejas", "d": "Cejas alineadas y peinadas hacia arriba.", "p": 600, "t": "60 min"},
+        {"n": "Dúo lash lifting + cejas", "d": "El paquete completo de mirada.", "p": 570, "t": "2 h 30 min"},
+        {"n": "Diseño, depilación y planchado de cejas", "d": "Diseño según tu rostro.", "p": null, "t": "45 min"}
+      ]
+    },
+    {
+      "grupo": "Facial",
+      "items": [
+        {"n": "Limpieza facial profunda", "d": "Extracción, exfoliación y mascarilla según tu piel.", "p": null, "t": "75 min"},
+        {"n": "Facial etnobotánico completo", "d": "Limpieza, exfoliación, mascarilla natural, masaje facial y fototerapia LED.", "p": 870, "t": "90 min"},
+        {"n": "Facial antiedad con gadgets", "d": "Radiofrecuencia y estimulación para firmeza.", "p": null, "t": "90 min"},
+        {"n": "Micropigmentación de labios", "d": "Color y definición con acabado natural.", "p": null, "t": "3 h"}
+      ]
+    },
+    {
+      "grupo": "Cuerpo",
+      "items": [
+        {"n": "Masaje relajante", "d": "Descontracturante, aceites naturales.", "p": 470, "t": "60 min"},
+        {"n": "Masaje + facial (combo)", "d": "Dos tratamientos en una sola visita.", "p": 470, "t": "90 min"},
+        {"n": "Tratamiento corporal etnobotánico", "d": "Exfoliación y envoltura con activos botánicos.", "p": null, "t": "75 min"},
+        {"n": "Masaje craneofacial", "d": "Alivio de tensión en cuello, mandíbula y cuero cabelludo.", "p": null, "t": "45 min"}
+      ]
+    }
+  ],
+  "promos": [
+    {"titulo": "Experiencia Dúo", "texto": "Lash lifting + mascarilla etnobotánica + espumoso + Polaroid, para dos. $699 por persona.", "nota": "Reserva con $100"},
+    {"titulo": "Lunes de promo relámpago", "texto": "Facial etnobotánico completo de $870 a $550. Solo 5 lugares.", "nota": "Solo lunes"}
+  ],
+  "galeria": [
+    {"img": "img/bruja1.jpg", "alt": "Sesión temática de Visage Naturel"},
+    {"img": "img/bruja2.jpg", "alt": "Preparando los tratamientos"},
+    {"img": "img/g2.jpg", "alt": "Visage Naturel"},
+    {"img": "img/g3.jpg", "alt": "Visage Naturel"},
+    {"img": "img/grupo.jpg", "alt": "Formación y equipo"}
+  ],
+  "redes": [
+    {"tipo": "Instagram", "handle": "@visagenaturel", "url": "https://instagram.com/visagenaturel"},
+    {"tipo": "Facebook", "handle": "Visage Naturel", "url": "https://www.facebook.com/visagenaturel"}
+  ]
+}
