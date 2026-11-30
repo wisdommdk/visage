@@ -1,0 +1,17 @@
+[Unit]
+Description=Agenda Visage Naturel (Google Calendar)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/data/visage
+Environment=PUERTO=8790
+Environment=RESERVAS_BD=/opt/data/visage/reservas.db
+ExecStart=/usr/bin/python3 /opt/data/visage/calendario_google.py
+Restart=always
+RestartSec=5
+User=hermes
+
+[Install]
+WantedBy=multi-user.target
