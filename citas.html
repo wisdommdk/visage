@@ -206,6 +206,6 @@ var qs=new URLSearchParams(location.search), pedido=qs.get('sv');
 if(pedido){var f=SERVICIOS.filter(function(s){return s.n.toLowerCase()===pedido.toLowerCase()})[0];
   if(f) sel.servicio=f;}
 pintarLista('');
-if(sel.servicio && API_LISTA) cargarDias();
+if(sel.servicio) cargarDias();
 }
 </script></body></html>
