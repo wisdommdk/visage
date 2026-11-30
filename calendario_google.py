@@ -26,7 +26,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 BASE = os.path.dirname(os.path.abspath(__file__))
 BD = os.environ.get('RESERVAS_BD', os.path.join(BASE, 'reservas.db'))
 CONF = os.path.join(BASE, 'negocio.json')
-CRED_GOOGLE = os.path.join(BASE, 'gcal_credenciales.json')
+CRED_GOOGLE = os.environ.get('GCAL_CREDENCIALES', os.path.join(BASE, 'gcal_credenciales.json'))
 ZONA = 'America/Mexico_City'
 BASE_OAUTH = os.environ.get('G_OAUTH', 'https://oauth2.googleapis.com')
 BASE_API = os.environ.get('G_API', 'https://www.googleapis.com')
@@ -46,9 +46,12 @@ class Google:
         self.cred = None
         self.token = None
         self.vence = 0
-        if os.path.exists(CRED_GOOGLE):
+        ruta = CRED_GOOGLE
+        if not os.path.exists(ruta) and os.path.exists('/datos/gcal_credenciales.json'):
+            ruta = '/datos/gcal_credenciales.json'
+        if os.path.exists(ruta):
             try:
-                self.cred = json.load(open(CRED_GOOGLE, encoding='utf-8'))
+                self.cred = json.load(open(ruta, encoding='utf-8'))
             except Exception as ex:
                 print('credenciales de Google ilegibles:', ex, flush=True)
 
@@ -229,15 +232,18 @@ def guardar(datos):
 
 
 def avisar(datos, rid):
-    u = p = None
-    try:
-        for l in open('/opt/data/config_correo.txt', encoding='utf-8'):
-            if l.startswith('GMAIL_USER='):
-                u = l.split('=', 1)[1].strip().strip('"')
-            if l.startswith('GMAIL_APP_PASSWORD='):
-                p = l.split('=', 1)[1].strip().strip('"').replace(' ', '')
-    except FileNotFoundError:
-        pass
+    # En el contenedor vienen del entorno; en la PC, del archivo de siempre.
+    u = os.environ.get('GMAIL_USER')
+    p = (os.environ.get('GMAIL_APP_PASSWORD') or '').replace(' ', '') or None
+    if not (u and p):
+        try:
+            for l in open(os.environ.get('CONFIG_CORREO', '/opt/data/config_correo.txt'), encoding='utf-8'):
+                if l.startswith('GMAIL_USER='):
+                    u = l.split('=', 1)[1].strip().strip('"')
+                if l.startswith('GMAIL_APP_PASSWORD='):
+                    p = l.split('=', 1)[1].strip().strip('"').replace(' ', '')
+        except FileNotFoundError:
+            pass
     if not (u and p):
         return False
     n = conf()
