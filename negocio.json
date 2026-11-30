@@ -155,24 +155,7 @@
       "nota": "Solo lunes"
     }
   ],
-  "galeria": [
-    {
-      "img": "img/bruja1.jpg",
-      "alt": "Sesión temática de Visage Naturel"
-    },
-    {
-      "img": "img/bruja2.jpg",
-      "alt": "Preparando los tratamientos"
-    },
-    {
-      "img": "img/g2.jpg",
-      "alt": "Visage Naturel"
-    },
-    {
-      "img": "img/g3.jpg",
-      "alt": "Visage Naturel"
-    }
-  ],
+  "galeria": [],
   "redes": [
     {
       "tipo": "Instagram",
