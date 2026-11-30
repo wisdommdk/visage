@@ -1,0 +1,11 @@
+.git
+.gitignore
+__pycache__/
+*.pyc
+_prev/
+*.db
+*.db-journal
+gcal_credenciales.json
+ilustraciones/src/
+qr.svg
+Nube*.md
