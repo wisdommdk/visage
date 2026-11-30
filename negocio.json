@@ -16,13 +16,14 @@
   "maps": "https://www.google.com/maps/search/?api=1&query=Diagonal+de+San+Antonio+945+Narvarte+Poniente+CDMX",
   "principal": "Faciales, corporales, pestañas y cejas",
   "paleta": {
-    "verde_900": "#5a3620",
-    "verde_700": "#7a4a30",
-    "verde_500": "#8a6250",
-    "verde_100": "#f1e2cf",
-    "crema": "#f0f0f2",
-    "dorado": "#b08a52",
-    "tinta": "#3b2417"
+    "verde_900": "#12332a",
+    "verde_700": "#1d5c48",
+    "verde_500": "#2f8f6e",
+    "verde_300": "#7fc8a9",
+    "verde_100": "#dff2e7",
+    "crema": "#fffdf8",
+    "dorado": "#c9a227",
+    "tinta": "#16241f"
   },
   "horario": [
     [
